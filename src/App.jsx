@@ -231,7 +231,7 @@ function App() {
         <h2>OJT Experience</h2>
 
         <div className="card">
-          <h3>Educational Management Center (EMC)</h3>
+          <h3>HEADQUARTERS East Mindanao Command Armed Forces of the Philippines (EMC, AFP)</h3>
 
           <p>
             Completed 486 hours of OJT involving data encoding, document
