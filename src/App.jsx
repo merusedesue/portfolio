@@ -86,7 +86,7 @@ function App() {
             transition={{ duration: 0.6 }}
           >
             <img
-              src="/profile.jpg"
+              src={import.meta.env.BASE_URL + encodeURI('profile.jpg')}
               alt="Ana Mercedes U. Ebo"
               className="profile-pic"
             />
@@ -200,28 +200,28 @@ function App() {
             className="certificate-card"
             whileHover={{ scale: 1.05 }}
           >
-            <img src="/certificate 1.jpg" alt="Certificate 1" />
+            <img src={import.meta.env.BASE_URL + encodeURI('certificate 1.jpg')} alt="Certificate 1" />
           </motion.div>
 
           <motion.div
             className="certificate-card"
             whileHover={{ scale: 1.05 }}
           >
-            <img src="/certificate 2.jpg" alt="Certificate 2" />
+            <img src={import.meta.env.BASE_URL + encodeURI('certificate 2.jpg')} alt="Certificate 2" />
           </motion.div>
 
           <motion.div
             className="certificate-card"
             whileHover={{ scale: 1.05 }}
           >
-            <img src="/certificate 3.png" alt="Certificate 3" />
+            <img src={import.meta.env.BASE_URL + encodeURI('certificate 3.png')} alt="Certificate 3" />
           </motion.div>
 
           <motion.div
             className="certificate-card"
             whileHover={{ scale: 1.05 }}
           >
-            <img src="/ojt certificate.png" alt="OJT Certificate" />
+            <img src={import.meta.env.BASE_URL + encodeURI('ojt certificate.png')} alt="OJT Certificate" />
           </motion.div>
         </div>
       </section>
